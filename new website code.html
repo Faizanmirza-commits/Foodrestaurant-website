@@ -1,0 +1,1032 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Delicious Bites | Best Food Delivery in Lahore - 30 Minute Delivery</title>
+<meta name="description" content="Delicious Bites - Serving the best taste in Lahore since 2020. Order Falooda, Biryani, Pizza, Burger & Rabri online with 30 minute delivery. Order directly on WhatsApp.">
+<meta name="keywords" content="Delicious Bites, food delivery Lahore, order food Lahore, biryani, falooda, pizza, burger, rabri, WhatsApp order">
+<meta name="robots" content="index, follow">
+<meta property="og:title" content="Delicious Bites | Taste That You Will Remember">
+<meta property="og:description" content="Order the best food in Lahore with 30 minute delivery. Order now on WhatsApp.">
+<meta property="og:type" content="restaurant.menu">
+
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Fraunces:ital,opsz,wght@0,9..144,400;0,9..144,600;0,9..144,700;0,9..144,900;1,9..144,500&family=Manrope:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+
+<style>
+  :root{
+    --maroon:#7a0d15;
+    --red:#b3121c;
+    --red-bright:#d81e2c;
+    --gold:#c9972e;
+    --gold-light:#e8c069;
+    --cream:#fff8ee;
+    --ink:#2a1810;
+    --ink-soft:#5c483f;
+    --line:rgba(122,13,21,0.14);
+    --shadow: 0 20px 45px -20px rgba(122,13,21,0.35);
+    --radius: 18px;
+  }
+
+  *{margin:0;padding:0;box-sizing:border-box;}
+  html{scroll-behavior:smooth;}
+
+  body{
+    font-family:'Manrope', sans-serif;
+    color:var(--ink);
+    background:var(--cream);
+    line-height:1.6;
+    overflow-x:hidden;
+  }
+
+  h1,h2,h3,h4{
+    font-family:'Fraunces', serif;
+    color:var(--maroon);
+    line-height:1.15;
+  }
+
+  a{text-decoration:none;color:inherit;}
+  ul{list-style:none;}
+  img{max-width:100%;display:block;}
+  button{font-family:inherit;cursor:pointer;border:none;}
+  :focus-visible{outline:3px solid var(--gold); outline-offset:3px;}
+
+  .container{
+    max-width:1240px;
+    margin:0 auto;
+    padding:0 24px;
+  }
+
+  /* ---------- eyebrow / label style ---------- */
+  .eyebrow{
+    display:inline-flex;
+    align-items:center;
+    gap:10px;
+    font-size:0.78rem;
+    letter-spacing:0.16em;
+    text-transform:uppercase;
+    color:var(--red);
+    font-weight:700;
+    margin-bottom:14px;
+  }
+  .eyebrow::before{
+    content:"";
+    width:26px;
+    height:2px;
+    background:var(--gold);
+    display:inline-block;
+  }
+
+  /* ---------- HEADER ---------- */
+  header{
+    position:sticky;
+    top:0;
+    z-index:1000;
+    background:rgba(255,248,238,0.92);
+    backdrop-filter:blur(10px);
+    border-bottom:1px solid var(--line);
+    transition:box-shadow .3s ease;
+  }
+  header.scrolled{ box-shadow:0 8px 24px -12px rgba(122,13,21,0.25); }
+
+  .nav-wrap{
+    display:flex;
+    align-items:center;
+    justify-content:space-between;
+    padding:14px 24px;
+  }
+
+  .logo{
+    font-family:'Fraunces', serif;
+    font-weight:900;
+    font-size:1.55rem;
+    color:var(--maroon);
+    display:flex;
+    align-items:center;
+    gap:8px;
+    letter-spacing:-0.01em;
+  }
+  .logo span{color:var(--gold);}
+  .logo i{color:var(--gold);}
+
+  nav.main-nav{
+    display:flex;
+    align-items:center;
+    gap:36px;
+  }
+  nav.main-nav a{
+    font-weight:600;
+    font-size:0.95rem;
+    color:var(--ink);
+    position:relative;
+    padding:6px 2px;
+  }
+  nav.main-nav a::after{
+    content:"";
+    position:absolute;
+    left:0; bottom:0;
+    width:0%;
+    height:2px;
+    background:var(--gold);
+    transition:width .25s ease;
+  }
+  nav.main-nav a:hover::after{width:100%;}
+
+  .btn{
+    display:inline-flex;
+    align-items:center;
+    gap:9px;
+    padding:12px 24px;
+    border-radius:100px;
+    font-weight:700;
+    font-size:0.92rem;
+    transition:transform .2s ease, box-shadow .2s ease;
+    white-space:nowrap;
+  }
+  .btn-whatsapp{
+    background:linear-gradient(135deg,#25d366,#1eb757);
+    color:#fff;
+    box-shadow:0 10px 24px -8px rgba(37,211,102,0.55);
+  }
+  .btn-whatsapp:hover{ transform:translateY(-2px); box-shadow:0 14px 28px -8px rgba(37,211,102,0.65); }
+
+  .btn-gold{
+    background:linear-gradient(135deg,var(--gold-light),var(--gold));
+    color:var(--maroon);
+    box-shadow:0 10px 24px -10px rgba(201,151,46,0.6);
+  }
+  .btn-gold:hover{ transform:translateY(-2px); }
+
+  .btn-outline{
+    background:transparent;
+    color:#fff;
+    border:1.5px solid rgba(255,255,255,0.8);
+  }
+  .btn-outline:hover{ background:rgba(255,255,255,0.12); transform:translateY(-2px); }
+
+  .burger{
+    display:none;
+    background:none;
+    font-size:1.5rem;
+    color:var(--maroon);
+  }
+
+  /* ---------- HERO ---------- */
+  .hero{
+    position:relative;
+    min-height:92vh;
+    display:flex;
+    align-items:center;
+    color:#fff;
+    background:
+      linear-gradient(160deg, rgba(58,7,11,0.82) 10%, rgba(122,13,21,0.55) 55%, rgba(20,4,6,0.85) 100%),
+      url('https://images.unsplash.com/photo-1600891964599-f61ba0e24092?auto=format&fit=crop&w=1600&q=80') center/cover no-repeat;
+    overflow:hidden;
+  }
+  .hero::after{
+    content:"";
+    position:absolute;
+    inset:0;
+    background:radial-gradient(circle at 85% 20%, rgba(201,151,46,0.35), transparent 45%);
+    pointer-events:none;
+  }
+  .hero-content{
+    position:relative;
+    z-index:2;
+    max-width:680px;
+    padding:120px 24px 100px;
+  }
+  .hero .eyebrow{color:var(--gold-light);}
+  .hero .eyebrow::before{background:var(--gold-light);}
+  .hero h1{
+    font-size:clamp(2.6rem,6vw,4.6rem);
+    color:#fff;
+    font-weight:900;
+    margin-bottom:18px;
+    letter-spacing:-0.01em;
+  }
+  .hero h1 em{
+    font-style:italic;
+    color:var(--gold-light);
+    font-weight:500;
+  }
+  .hero p.tagline{
+    font-size:clamp(1.05rem,2vw,1.3rem);
+    color:rgba(255,248,238,0.9);
+    margin-bottom:36px;
+    max-width:520px;
+    font-weight:500;
+  }
+  .hero-ctas{
+    display:flex;
+    gap:16px;
+    flex-wrap:wrap;
+  }
+  .hero-ctas .btn{padding:15px 30px; font-size:1rem;}
+
+  .hero-scroll{
+    position:absolute;
+    bottom:34px;
+    left:50%;
+    transform:translateX(-50%);
+    z-index:2;
+    color:rgba(255,248,238,0.75);
+    font-size:0.8rem;
+    letter-spacing:0.14em;
+    text-transform:uppercase;
+    display:flex;
+    flex-direction:column;
+    align-items:center;
+    gap:8px;
+  }
+  .hero-scroll i{ animation:bob 1.8s ease-in-out infinite; }
+  @keyframes bob{ 0%,100%{transform:translateY(0);} 50%{transform:translateY(8px);} }
+
+  /* ---------- SECTION generic ---------- */
+  section{ padding:100px 0; position:relative; }
+  .section-head{
+    text-align:center;
+    max-width:640px;
+    margin:0 auto 56px;
+  }
+  .section-head h2{
+    font-size:clamp(2rem,4vw,2.8rem);
+    font-weight:700;
+  }
+  .section-head p{ color:var(--ink-soft); font-size:1.05rem; margin-top:14px; }
+
+  /* ---------- ABOUT ---------- */
+  #about{ background:var(--cream); }
+  .about-grid{
+    display:grid;
+    grid-template-columns:1fr 1fr;
+    gap:60px;
+    align-items:center;
+  }
+  .about-media{
+    position:relative;
+    border-radius:var(--radius);
+    overflow:hidden;
+    box-shadow:var(--shadow);
+    aspect-ratio:4/5;
+  }
+  .about-media img{width:100%;height:100%;object-fit:cover;}
+  .about-badge{
+    position:absolute;
+    bottom:20px; left:20px;
+    background:rgba(255,248,238,0.95);
+    color:var(--maroon);
+    padding:14px 20px;
+    border-radius:14px;
+    font-weight:800;
+    font-family:'Fraunces', serif;
+    box-shadow:var(--shadow);
+    display:flex; align-items:center; gap:10px;
+  }
+  .about-badge i{color:var(--gold); font-size:1.4rem;}
+  .about-text h2{ margin-bottom:20px; }
+  .about-text p.lead{
+    font-size:1.1rem;
+    color:var(--ink-soft);
+    margin-bottom:28px;
+  }
+  .about-stats{
+    display:grid;
+    grid-template-columns:repeat(3,1fr);
+    gap:16px;
+  }
+  .stat{
+    background:#fff;
+    border:1px solid var(--line);
+    border-radius:14px;
+    padding:20px 14px;
+    text-align:center;
+  }
+  .stat i{ color:var(--gold); font-size:1.3rem; margin-bottom:8px; }
+  .stat strong{
+    display:block;
+    font-family:'Fraunces', serif;
+    color:var(--maroon);
+    font-size:1.4rem;
+  }
+  .stat span{ font-size:0.82rem; color:var(--ink-soft); }
+
+  /* ---------- MAIN LAYOUT (menu + sidebar) ---------- */
+  #menu{ background:linear-gradient(180deg, #fff 0%, var(--cream) 100%); }
+  .menu-layout{
+    display:grid;
+    grid-template-columns:1fr 300px;
+    gap:48px;
+    align-items:start;
+  }
+
+  .menu-grid{
+    display:grid;
+    grid-template-columns:repeat(3,1fr);
+    gap:28px;
+  }
+
+  .card{
+    background:#fff;
+    border-radius:var(--radius);
+    overflow:hidden;
+    box-shadow:0 10px 30px -18px rgba(42,24,16,0.25);
+    border:1px solid var(--line);
+    transition:transform .3s ease, box-shadow .3s ease;
+    display:flex;
+    flex-direction:column;
+  }
+  .card:hover{
+    transform:translateY(-8px);
+    box-shadow:var(--shadow);
+  }
+  .card-media{
+    position:relative;
+    aspect-ratio:4/3;
+    overflow:hidden;
+  }
+  .card-media img{
+    width:100%; height:100%; object-fit:cover;
+    transition:transform .5s ease;
+  }
+  .card:hover .card-media img{ transform:scale(1.08); }
+  .card-price{
+    position:absolute;
+    top:14px; right:14px;
+    background:var(--maroon);
+    color:var(--gold-light);
+    font-weight:800;
+    font-family:'Fraunces', serif;
+    padding:6px 14px;
+    border-radius:100px;
+    font-size:0.95rem;
+    box-shadow:0 6px 16px -6px rgba(0,0,0,0.4);
+  }
+  .card-body{
+    padding:22px 22px 24px;
+    display:flex;
+    flex-direction:column;
+    gap:10px;
+    flex:1;
+  }
+  .card-body h3{ font-size:1.3rem; }
+  .card-body p{ color:var(--ink-soft); font-size:0.92rem; flex:1; }
+  .card .btn{
+    margin-top:6px;
+    justify-content:center;
+    width:100%;
+  }
+
+  /* ---------- SIDEBAR (desktop only) ---------- */
+  .sidebar{
+    position:sticky;
+    top:100px;
+    display:flex;
+    flex-direction:column;
+    gap:22px;
+  }
+  .side-box{
+    background:#fff;
+    border:1px solid var(--line);
+    border-radius:16px;
+    padding:22px;
+    box-shadow:0 10px 30px -20px rgba(42,24,16,0.25);
+  }
+  .side-box h4{
+    font-size:1rem;
+    margin-bottom:14px;
+    display:flex; align-items:center; gap:8px;
+  }
+  .side-box h4 i{ color:var(--gold); }
+
+  .search-box{
+    display:flex;
+    align-items:center;
+    border:1.5px solid var(--line);
+    border-radius:100px;
+    padding:10px 16px;
+    gap:10px;
+  }
+  .search-box input{
+    border:none;
+    outline:none;
+    flex:1;
+    font-family:inherit;
+    font-size:0.9rem;
+    background:transparent;
+  }
+  .search-box i{ color:var(--ink-soft); }
+
+  .special-item{
+    display:flex;
+    gap:12px;
+    align-items:center;
+  }
+  .special-item img{
+    width:64px; height:64px;
+    border-radius:10px;
+    object-fit:cover;
+    flex-shrink:0;
+  }
+  .special-item h5{
+    font-family:'Fraunces', serif;
+    color:var(--maroon);
+    font-size:1rem;
+  }
+  .special-item span{
+    color:var(--gold);
+    font-weight:700;
+    font-size:0.9rem;
+  }
+
+  .delivery-banner{
+    background:linear-gradient(135deg,var(--maroon),var(--red));
+    color:#fff;
+    text-align:center;
+    padding:24px 18px;
+    border-radius:16px;
+  }
+  .delivery-banner i{ font-size:1.8rem; color:var(--gold-light); margin-bottom:8px; }
+  .delivery-banner h4{ color:#fff; margin-bottom:6px; font-family:'Fraunces', serif; font-size:1.15rem; }
+  .delivery-banner p{ font-size:0.85rem; color:rgba(255,248,238,0.85); }
+
+  /* ---------- CONTACT ---------- */
+  #contact{ background:var(--cream); }
+  .contact-grid{
+    display:grid;
+    grid-template-columns:1fr 1fr;
+    gap:40px;
+    align-items:stretch;
+  }
+  .map-wrap{
+    border-radius:var(--radius);
+    overflow:hidden;
+    box-shadow:var(--shadow);
+    min-height:420px;
+    border:1px solid var(--line);
+  }
+  .map-wrap iframe{ width:100%; height:100%; min-height:420px; border:0; }
+
+  .contact-form{
+    background:#fff;
+    border-radius:var(--radius);
+    padding:36px;
+    box-shadow:var(--shadow);
+    border:1px solid var(--line);
+    display:flex;
+    flex-direction:column;
+    gap:18px;
+  }
+  .contact-form h3{ font-size:1.5rem; margin-bottom:4px; }
+  .field label{
+    display:block;
+    font-size:0.85rem;
+    font-weight:700;
+    color:var(--ink-soft);
+    margin-bottom:6px;
+  }
+  .field input, .field textarea{
+    width:100%;
+    padding:13px 16px;
+    border-radius:10px;
+    border:1.5px solid var(--line);
+    font-family:inherit;
+    font-size:0.95rem;
+    background:var(--cream);
+    transition:border-color .2s ease;
+  }
+  .field input:focus, .field textarea:focus{
+    border-color:var(--gold);
+    outline:none;
+  }
+  .field textarea{ resize:vertical; min-height:110px; }
+  .contact-form .btn{ justify-content:center; margin-top:6px; }
+  .form-note{ font-size:0.8rem; color:var(--ink-soft); text-align:center; }
+
+  /* ---------- FOOTER ---------- */
+  footer{
+    background:linear-gradient(180deg, #2a0a0d, #1a0507);
+    color:rgba(255,248,238,0.85);
+    padding:70px 0 0;
+  }
+  .footer-grid{
+    display:grid;
+    grid-template-columns:1.4fr 1fr 1fr 1fr;
+    gap:40px;
+    padding-bottom:50px;
+    border-bottom:1px solid rgba(255,248,238,0.12);
+  }
+  .footer-grid h4{
+    color:var(--gold-light);
+    font-family:'Fraunces', serif;
+    font-size:1.15rem;
+    margin-bottom:20px;
+  }
+  .footer-logo{
+    font-family:'Fraunces', serif;
+    font-weight:900;
+    font-size:1.5rem;
+    color:#fff;
+    margin-bottom:14px;
+  }
+  .footer-logo span{ color:var(--gold-light); }
+  .footer-grid p{ font-size:0.92rem; line-height:1.7; color:rgba(255,248,238,0.7); }
+  .footer-grid ul li{ margin-bottom:11px; }
+  .footer-grid ul li a{
+    font-size:0.92rem;
+    color:rgba(255,248,238,0.75);
+    transition:color .2s ease;
+  }
+  .footer-grid ul li a:hover{ color:var(--gold-light); }
+  .footer-contact li{
+    display:flex;
+    align-items:flex-start;
+    gap:10px;
+    font-size:0.9rem;
+    color:rgba(255,248,238,0.75);
+    margin-bottom:14px;
+  }
+  .footer-contact i{ color:var(--gold-light); margin-top:3px; }
+  .footer-wa{
+    display:inline-flex;
+    align-items:center;
+    gap:9px;
+    background:linear-gradient(135deg,#25d366,#1eb757);
+    color:#fff;
+    padding:10px 18px;
+    border-radius:100px;
+    font-weight:700;
+    font-size:0.88rem;
+    margin-bottom:16px;
+  }
+  .social-icons{
+    display:flex;
+    gap:12px;
+    margin-bottom:22px;
+  }
+  .social-icons a{
+    width:38px; height:38px;
+    border-radius:50%;
+    background:rgba(255,248,238,0.08);
+    display:flex; align-items:center; justify-content:center;
+    color:#fff;
+    transition:background .2s ease, transform .2s ease;
+  }
+  .social-icons a:hover{ background:var(--gold); color:var(--maroon); transform:translateY(-3px); }
+  .payment-icons{ display:flex; gap:10px; flex-wrap:wrap; }
+  .payment-icons span{
+    font-size:0.72rem;
+    background:rgba(255,248,238,0.08);
+    padding:6px 10px;
+    border-radius:6px;
+    color:rgba(255,248,238,0.8);
+  }
+  .footer-bottom{
+    text-align:center;
+    padding:26px 0;
+    font-size:0.85rem;
+    color:rgba(255,248,238,0.6);
+  }
+
+  /* ---------- POPUP ---------- */
+  .popup-overlay{
+    position:fixed;
+    inset:0;
+    background:rgba(20,4,6,0.65);
+    backdrop-filter:blur(4px);
+    z-index:3000;
+    display:flex;
+    align-items:center;
+    justify-content:center;
+    opacity:0;
+    pointer-events:none;
+    transition:opacity .35s ease;
+    padding:20px;
+  }
+  .popup-overlay.show{ opacity:1; pointer-events:auto; }
+  .popup-box{
+    background:var(--cream);
+    max-width:400px;
+    width:100%;
+    border-radius:20px;
+    padding:38px 30px 30px;
+    text-align:center;
+    position:relative;
+    box-shadow:0 30px 60px -20px rgba(0,0,0,0.5);
+    border:2px solid var(--gold);
+    transform:scale(0.85) translateY(20px);
+    transition:transform .35s ease;
+  }
+  .popup-overlay.show .popup-box{ transform:scale(1) translateY(0); }
+  .popup-close{
+    position:absolute;
+    top:14px; right:14px;
+    width:32px; height:32px;
+    border-radius:50%;
+    background:rgba(122,13,21,0.08);
+    color:var(--maroon);
+    display:flex; align-items:center; justify-content:center;
+    font-size:1rem;
+  }
+  .popup-close:hover{ background:var(--maroon); color:#fff; }
+  .popup-box .ribbon{
+    width:64px; height:64px;
+    border-radius:50%;
+    background:linear-gradient(135deg,var(--gold-light),var(--gold));
+    display:flex; align-items:center; justify-content:center;
+    margin:0 auto 16px;
+    font-size:1.6rem;
+    color:var(--maroon);
+  }
+  .popup-box h3{ font-size:1.5rem; margin-bottom:10px; }
+  .popup-box p{ color:var(--ink-soft); margin-bottom:22px; font-size:0.95rem; }
+  .popup-box .btn{ width:100%; justify-content:center; }
+
+  /* ---------- MOBILE NAV ---------- */
+  @media (max-width: 992px){
+    .menu-layout{ grid-template-columns:1fr; }
+    .sidebar{ display:none; }
+    .menu-grid{ grid-template-columns:repeat(2,1fr); }
+    .about-grid{ grid-template-columns:1fr; }
+    .contact-grid{ grid-template-columns:1fr; }
+    .footer-grid{ grid-template-columns:1fr 1fr; }
+  }
+
+  @media (max-width: 768px){
+    .burger{ display:block; }
+    nav.main-nav{
+      position:fixed;
+      top:70px; left:0; right:0;
+      background:var(--cream);
+      flex-direction:column;
+      align-items:flex-start;
+      gap:0;
+      padding:10px 24px 20px;
+      border-bottom:1px solid var(--line);
+      transform:translateY(-130%);
+      opacity:0;
+      transition:transform .3s ease, opacity .3s ease;
+      z-index:999;
+    }
+    nav.main-nav.open{ transform:translateY(0); opacity:1; }
+    nav.main-nav a{ padding:12px 0; width:100%; border-bottom:1px solid var(--line); }
+    .nav-wa{ display:none; }
+    nav.main-nav .btn-whatsapp{ display:inline-flex; margin-top:14px; }
+
+    .menu-grid{ grid-template-columns:1fr; }
+    .footer-grid{ grid-template-columns:1fr; gap:32px; }
+    .about-stats{ grid-template-columns:repeat(3,1fr); }
+    section{ padding:70px 0; }
+    .hero-content{ padding:100px 20px 80px; }
+    .hero-ctas .btn{ flex:1; justify-content:center; }
+  }
+</style>
+</head>
+<body>
+
+<!-- ================= HEADER ================= -->
+<header id="siteHeader">
+  <div class="nav-wrap container">
+    <a href="#home" class="logo"><i class="fa-solid fa-utensils"></i>Delicious<span> Bites</span></a>
+
+    <nav class="main-nav" id="mainNav">
+      <a href="#home" class="nav-link">Home</a>
+      <a href="#about" class="nav-link">About</a>
+      <a href="#menu" class="nav-link">Menu</a>
+      <a href="#contact" class="nav-link">Contact</a>
+      <a class="btn btn-whatsapp" target="_blank" rel="noopener"
+         href="https://wa.me/923106396034?text=Hello%20I%20want%20to%20place%20an%20order%20from%20Delicious%20Bites">
+        <i class="fa-brands fa-whatsapp"></i> Order on WhatsApp
+      </a>
+    </nav>
+
+    <a class="btn btn-whatsapp nav-wa" target="_blank" rel="noopener"
+       href="https://wa.me/923106396034?text=Hello%20I%20want%20to%20place%20an%20order%20from%20Delicious%20Bites">
+      <i class="fa-brands fa-whatsapp"></i> Order
+    </a>
+
+    <button class="burger" id="burgerBtn" aria-label="Toggle menu"><i class="fa-solid fa-bars"></i></button>
+  </div>
+</header>
+
+<!-- ================= HERO ================= -->
+<section id="home" class="hero">
+  <div class="hero-content">
+    <span class="eyebrow">Lahore's Favourite Kitchen Since 2020</span>
+    <h1>Delicious <em>Bites</em></h1>
+    <p class="tagline">Taste That You Will Remember</p>
+    <div class="hero-ctas">
+      <a href="#menu" class="btn btn-gold" id="orderNowHero"><i class="fa-solid fa-bag-shopping"></i> Order Now</a>
+      <a href="#menu" class="btn btn-outline"><i class="fa-solid fa-book-open"></i> View Menu</a>
+    </div>
+  </div>
+  <div class="hero-scroll"><span>Scroll</span><i class="fa-solid fa-chevron-down"></i></div>
+</section>
+
+<!-- ================= ABOUT ================= -->
+<section id="about">
+  <div class="container about-grid">
+    <div class="about-media">
+      <img src="https://images.unsplash.com/photo-1517248135467-4c7edcad34c4?auto=format&fit=crop&w=900&q=80" alt="Chef preparing fresh food at Delicious Bites Lahore" loading="lazy">
+      <div class="about-badge"><i class="fa-solid fa-award"></i> Since 2020</div>
+    </div>
+    <div class="about-text">
+      <span class="eyebrow">About Us</span>
+      <h2>Fresh Ingredients, Fast Delivery, Honest Flavour</h2>
+      <p class="lead">Serving the best taste in Lahore since 2020. We provide 30 minute delivery and fresh ingredients, so every plate that leaves our kitchen tastes like it was made just for you.</p>
+      <div class="about-stats">
+        <div class="stat"><i class="fa-solid fa-clock"></i><strong>30 Min</strong><span>Delivery</span></div>
+        <div class="stat"><i class="fa-solid fa-leaf"></i><strong>100%</strong><span>Fresh Daily</span></div>
+        <div class="stat"><i class="fa-solid fa-star"></i><strong>4.8/5</strong><span>Customer Rating</span></div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ================= MENU + SIDEBAR ================= -->
+<section id="menu">
+  <div class="container">
+    <div class="section-head">
+      <span class="eyebrow">Our Menu</span>
+      <h2>Handpicked Favourites</h2>
+      <p>Five signature dishes our customers order again and again — tap Order Now to send it straight to WhatsApp.</p>
+    </div>
+
+    <div class="menu-layout">
+      <div class="menu-grid" id="menuGrid">
+
+        <div class="card">
+          <div class="card-media">
+            <img src="https://images.unsplash.com/photo-1601050690597-df0568f70950?auto=format&fit=crop&w=700&q=80" alt="Falooda dessert drink" loading="lazy">
+            <span class="card-price">Rs. 350</span>
+          </div>
+          <div class="card-body">
+            <h3>Falooda</h3>
+            <p>A chilled, layered dessert drink with vermicelli, basil seeds, jelly and rich rose syrup.</p>
+            <a class="btn btn-whatsapp" target="_blank" rel="noopener"
+               href="https://wa.me/923106396034?text=Hello%20I%20want%20to%20order%20Falooda%20for%20Rs.%20350%20from%20Delicious%20Bites">
+              <i class="fa-brands fa-whatsapp"></i> Order Now
+            </a>
+          </div>
+        </div>
+
+        <div class="card">
+          <div class="card-media">
+            <img src="https://images.unsplash.com/photo-1631515243349-e0cb75fb8d3a?auto=format&fit=crop&w=700&q=80" alt="Chicken biryani rice dish" loading="lazy">
+            <span class="card-price">Rs. 400</span>
+          </div>
+          <div class="card-body">
+            <h3>Biryani</h3>
+            <p>Fragrant basmati rice slow-cooked with tender chicken, whole spices and caramelised onions.</p>
+            <a class="btn btn-whatsapp" target="_blank" rel="noopener"
+               href="https://wa.me/923106396034?text=Hello%20I%20want%20to%20order%20Biryani%20for%20Rs.%20400%20from%20Delicious%20Bites">
+              <i class="fa-brands fa-whatsapp"></i> Order Now
+            </a>
+          </div>
+        </div>
+
+        <div class="card">
+          <div class="card-media">
+            <img src="https://images.unsplash.com/photo-1565299624946-b28f40a0ae38?auto=format&fit=crop&w=700&q=80" alt="Fresh baked pizza" loading="lazy">
+            <span class="card-price">Rs. 1200</span>
+          </div>
+          <div class="card-body">
+            <h3>Pizza</h3>
+            <p>Hand-tossed dough topped with a rich tomato base, melted mozzarella and your favourite toppings.</p>
+            <a class="btn btn-whatsapp" target="_blank" rel="noopener"
+               href="https://wa.me/923106396034?text=Hello%20I%20want%20to%20order%20Pizza%20for%20Rs.%201200%20from%20Delicious%20Bites">
+              <i class="fa-brands fa-whatsapp"></i> Order Now
+            </a>
+          </div>
+        </div>
+
+        <div class="card">
+          <div class="card-media">
+            <img src="https://images.unsplash.com/photo-1568901346375-23c9450c58cd?auto=format&fit=crop&w=700&q=80" alt="Juicy beef burger" loading="lazy">
+            <span class="card-price">Rs. 300</span>
+          </div>
+          <div class="card-body">
+            <h3>Burger</h3>
+            <p>A juicy grilled patty stacked with fresh veggies, cheese and our signature sauce in a soft bun.</p>
+            <a class="btn btn-whatsapp" target="_blank" rel="noopener"
+               href="https://wa.me/923106396034?text=Hello%20I%20want%20to%20order%20Burger%20for%20Rs.%20300%20from%20Delicious%20Bites">
+              <i class="fa-brands fa-whatsapp"></i> Order Now
+            </a>
+          </div>
+        </div>
+
+        <div class="card">
+          <div class="card-media">
+            <img src="https://images.unsplash.com/photo-1631206753348-db44968fd440?auto=format&fit=crop&w=700&q=80" alt="Rabri sweet dessert" loading="lazy">
+            <span class="card-price">Rs. 250</span>
+          </div>
+          <div class="card-body">
+            <h3>Rabri</h3>
+            <p>A thick, sweet condensed-milk dessert simmered slowly and finished with cardamom and nuts.</p>
+            <a class="btn btn-whatsapp" target="_blank" rel="noopener"
+               href="https://wa.me/923106396034?text=Hello%20I%20want%20to%20order%20Rabri%20for%20Rs.%20250%20from%20Delicious%20Bites">
+              <i class="fa-brands fa-whatsapp"></i> Order Now
+            </a>
+          </div>
+        </div>
+
+      </div>
+
+      <!-- SIDEBAR - desktop only -->
+      <aside class="sidebar">
+        <div class="side-box">
+          <h4><i class="fa-solid fa-magnifying-glass"></i> Search Menu</h4>
+          <div class="search-box">
+            <i class="fa-solid fa-magnifying-glass"></i>
+            <input type="text" id="menuSearch" placeholder="Search dishes...">
+          </div>
+        </div>
+
+        <div class="side-box">
+          <h4><i class="fa-solid fa-fire"></i> Today's Special</h4>
+          <div class="special-item">
+            <img src="https://images.unsplash.com/photo-1631515243349-e0cb75fb8d3a?auto=format&fit=crop&w=200&q=80" alt="Biryani special">
+            <div>
+              <h5>Biryani</h5>
+              <span>Rs. 400</span>
+            </div>
+          </div>
+        </div>
+
+        <div class="delivery-banner">
+          <i class="fa-solid fa-motorcycle"></i>
+          <h4>30 Minute Delivery</h4>
+          <p>Hot food, straight to your door — every single order.</p>
+        </div>
+      </aside>
+    </div>
+  </div>
+</section>
+
+<!-- ================= CONTACT ================= -->
+<section id="contact">
+  <div class="container">
+    <div class="section-head">
+      <span class="eyebrow">Get In Touch</span>
+      <h2>Visit Or Message Us</h2>
+      <p>Find us in Lahore, or send a message and our team will get back to you shortly.</p>
+    </div>
+
+    <div class="contact-grid">
+      <div class="map-wrap">
+        <iframe
+          src="https://www.google.com/maps?q=Lahore,Pakistan&output=embed"
+          allowfullscreen loading="lazy" referrerpolicy="no-referrer-when-downgrade"
+          title="Delicious Bites location in Lahore"></iframe>
+      </div>
+
+      <form class="contact-form" id="contactForm">
+        <h3>Send a Message</h3>
+        <div class="field">
+          <label for="cName">Name</label>
+          <input type="text" id="cName" name="name" placeholder="Your full name" required>
+        </div>
+        <div class="field">
+          <label for="cPhone">Phone</label>
+          <input type="tel" id="cPhone" name="phone" placeholder="03XX-XXXXXXX" required>
+        </div>
+        <div class="field">
+          <label for="cMessage">Message</label>
+          <textarea id="cMessage" name="message" placeholder="Tell us how we can help..." required></textarea>
+        </div>
+        <button type="submit" class="btn btn-gold"><i class="fa-solid fa-paper-plane"></i> Send Message</button>
+        <p class="form-note">Prefer WhatsApp? <a href="https://wa.me/923106396034" target="_blank" rel="noopener" style="color:var(--red); font-weight:700;">Chat with us directly</a>.</p>
+      </form>
+    </div>
+  </div>
+</section>
+
+<!-- ================= FOOTER ================= -->
+<footer>
+  <div class="container footer-grid">
+    <div>
+      <div class="footer-logo">Delicious<span> Bites</span></div>
+      <p>Serving the best taste in Lahore since 2020. Fresh ingredients, honest recipes, and 30 minute delivery to your doorstep.</p>
+      <div class="social-icons">
+        <a href="#" aria-label="Facebook"><i class="fa-brands fa-facebook-f"></i></a>
+        <a href="#" aria-label="Instagram"><i class="fa-brands fa-instagram"></i></a>
+        <a href="#" aria-label="TikTok"><i class="fa-brands fa-tiktok"></i></a>
+        <a href="https://wa.me/923106396034" target="_blank" rel="noopener" aria-label="WhatsApp"><i class="fa-brands fa-whatsapp"></i></a>
+      </div>
+    </div>
+
+    <div>
+      <h4>Quick Links</h4>
+      <ul>
+        <li><a href="#home">Home</a></li>
+        <li><a href="#about">About</a></li>
+        <li><a href="#menu">Menu</a></li>
+        <li><a href="#contact">Contact</a></li>
+      </ul>
+    </div>
+
+    <div>
+      <h4>Contact Us</h4>
+      <a class="footer-wa" target="_blank" rel="noopener"
+         href="https://wa.me/923106396034?text=Hello%20I%20want%20to%20place%20an%20order%20from%20Delicious%20Bites">
+        <i class="fa-brands fa-whatsapp"></i> 0310-6396034
+      </a>
+      <ul class="footer-contact">
+        <li><i class="fa-solid fa-envelope"></i> order@deliciousbites.pk</li>
+        <li><i class="fa-solid fa-location-dot"></i> Gulberg III, Lahore, Punjab, Pakistan</li>
+      </ul>
+    </div>
+
+    <div>
+      <h4>We Accept</h4>
+      <div class="payment-icons">
+        <span><i class="fa-solid fa-money-bill-wave"></i> Cash</span>
+        <span><i class="fa-brands fa-cc-visa"></i> Card</span>
+        <span><i class="fa-solid fa-mobile-screen"></i> EasyPaisa</span>
+        <span><i class="fa-solid fa-wallet"></i> JazzCash</span>
+      </div>
+    </div>
+  </div>
+
+  <div class="footer-bottom container">
+    &copy; 2026 Delicious Bites. All Rights Reserved. 30 Minute Delivery Available.
+  </div>
+</footer>
+
+<!-- ================= POPUP ================= -->
+<div class="popup-overlay" id="popupOverlay">
+  <div class="popup-box">
+    <button class="popup-close" id="popupClose" aria-label="Close popup"><i class="fa-solid fa-xmark"></i></button>
+    <div class="ribbon"><i class="fa-solid fa-percent"></i></div>
+    <h3>Get 10% OFF on First Order!</h3>
+    <p>Order on WhatsApp <strong>0310-6396034</strong> and mention this offer to claim your discount.</p>
+    <a class="btn btn-whatsapp" target="_blank" rel="noopener"
+       href="https://wa.me/923106396034?text=Hello%2C%20I%20want%20to%20claim%20my%2010%25%20OFF%20on%20my%20first%20order%20from%20Delicious%20Bites">
+      <i class="fa-brands fa-whatsapp"></i> Claim Offer Now
+    </a>
+  </div>
+</div>
+
+<script>
+  // Sticky header shadow on scroll
+  const header = document.getElementById('siteHeader');
+  window.addEventListener('scroll', () => {
+    header.classList.toggle('scrolled', window.scrollY > 10);
+  });
+
+  // Mobile nav toggle
+  const burgerBtn = document.getElementById('burgerBtn');
+  const mainNav = document.getElementById('mainNav');
+  burgerBtn.addEventListener('click', () => {
+    mainNav.classList.toggle('open');
+    const icon = burgerBtn.querySelector('i');
+    icon.classList.toggle('fa-bars');
+    icon.classList.toggle('fa-xmark');
+  });
+  document.querySelectorAll('.nav-link').forEach(link => {
+    link.addEventListener('click', () => {
+      mainNav.classList.remove('open');
+      burgerBtn.querySelector('i').classList.add('fa-bars');
+      burgerBtn.querySelector('i').classList.remove('fa-xmark');
+    });
+  });
+
+  // Popup after 3 seconds
+  const popupOverlay = document.getElementById('popupOverlay');
+  const popupClose = document.getElementById('popupClose');
+  setTimeout(() => { popupOverlay.classList.add('show'); }, 3000);
+  popupClose.addEventListener('click', () => popupOverlay.classList.remove('show'));
+  popupOverlay.addEventListener('click', (e) => {
+    if (e.target === popupOverlay) popupOverlay.classList.remove('show');
+  });
+
+  // Menu search filter
+  const menuSearch = document.getElementById('menuSearch');
+  const cards = document.querySelectorAll('#menuGrid .card');
+  menuSearch.addEventListener('input', (e) => {
+    const term = e.target.value.trim().toLowerCase();
+    cards.forEach(card => {
+      const name = card.querySelector('h3').textContent.toLowerCase();
+      card.style.display = name.includes(term) ? '' : 'none';
+    });
+  });
+
+  // Contact form -> send via WhatsApp
+  const contactForm = document.getElementById('contactForm');
+  contactForm.addEventListener('submit', (e) => {
+    e.preventDefault();
+    const name = document.getElementById('cName').value.trim();
+    const phone = document.getElementById('cPhone').value.trim();
+    const message = document.getElementById('cMessage').value.trim();
+    const text = `Hello, my name is ${name}.%0APhone: ${phone}%0AMessage: ${message}`;
+    const encoded = encodeURIComponent(`Hello, my name is ${name}.\nPhone: ${phone}\nMessage: ${message}`);
+    window.open(`https://wa.me/923106396034?text=${encoded}`, '_blank');
+    contactForm.reset();
+  });
+</script>
+
+</body>
+</html>
